@@ -1,0 +1,7 @@
+{
+  "versionCode": 8,
+  "versionName": "2.0.0",
+  "apkUrl": "https://raw.githubusercontent.com/Leoeze83/AdShield-Releases/main/apk/AdShield-v2.0.0.apk",
+  "sha256": "1f3be7fd6f38a7f469b5585c784f81f1f3821cec4dbe64623972a7e0a345b0a3",
+  "changelog": "AdShield v2.0.0: Modo Firewall Sin Red por app (0 % ads en juegos offline) + actualizador integrado con notificaciones y verificación SHA-256."
+}
