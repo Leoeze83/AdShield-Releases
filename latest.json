@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "2.0.2",
-  "apkUrl": "https://raw.githubusercontent.com/Leoeze83/AdShield-Releases/main/apk/AdShield-v2.0.2.apk",
-  "sha256": "d9ec9ce8660639a87ed8913a5fa95c01df6eceae3180dc4d4b7c659606a6bd0d",
-  "changelog": "v2.0.2: fix VPN IPv6 crash, intercept hardcoded public DNS, download new default lists immediately, fix back-to-Home navigation, CI mirror to AdShield-Releases"
+  "versionCode": 11,
+  "versionName": "2.1.0",
+  "apkUrl": "https://raw.githubusercontent.com/Leoeze83/AdShield-Releases/main/apk/AdShield-v2.1.0.apk",
+  "sha256": "c1356f48ca052e1d855165f2dde6cd86ddfc913f3a48d7ffd021a93b4502b6ca",
+  "changelog": "v2.1.0: corte total IPv4+IPv6 en Modo Sin Red, asistente para limpiar anuncios en caché, heurística de dominios descartables y bloqueo a un toque en Registro"
 }

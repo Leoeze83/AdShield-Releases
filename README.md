@@ -4,6 +4,6 @@ Este repositorio público contiene **únicamente los APKs firmados de AdShield y
 
 El código fuente de AdShield se mantiene en un repositorio privado.
 
-## Descarga directa (última versión: `v2.0.2`)
-- **APK:** [`apk/AdShield-v2.0.2.apk`](https://raw.githubusercontent.com/Leoeze83/AdShield-Releases/main/apk/AdShield-v2.0.2.apk)
+## Descarga directa (última versión: `v2.1.0`)
+- **APK:** [`apk/AdShield-v2.1.0.apk`](https://raw.githubusercontent.com/Leoeze83/AdShield-Releases/main/apk/AdShield-v2.1.0.apk)
 - **Índice de actualización:** [`latest.json`](https://raw.githubusercontent.com/Leoeze83/AdShield-Releases/main/latest.json)
